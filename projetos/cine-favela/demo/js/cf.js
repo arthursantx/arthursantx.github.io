@@ -288,7 +288,7 @@ document.documentElement.classList.add('js');
     document.body.append(caixa);
     const s = document.createElement('script');
     s.src = 'https://vlibras.gov.br/app/vlibras-plugin.js';
-    s.onload = () => { try { new window.VLibras.Widget('https://vlibras.gov.br/app'); } catch { /* sem rede */ } };
+    s.onload = () => { try { new window.VLibras.Widget('https://vlibras.gov.br/app'); window.dispatchEvent(new Event('load')); } catch { /* sem rede */ } }; // o widget se monta no evento load, que já aconteceu
     document.body.append(s);
   };
 
