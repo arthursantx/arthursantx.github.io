@@ -597,4 +597,8 @@ html:not(.js) .venn-alvos { display: none; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .js .revelar { opacity: 1; transform: none; }
 }
+.caso-logo { margin: 20px 0 0; display: flex; align-items: center; gap: 16px; }
+.caso-logo img { width: 120px; height: auto; border-radius: 14px; background: #000; }
+.caso-logo figcaption { font-size: 14px; color: var(--cinza); }
+.caso-nota { margin-top: 14px; font-size: 14px; color: var(--cinza); max-width: 60ch; }
 .caso-acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
