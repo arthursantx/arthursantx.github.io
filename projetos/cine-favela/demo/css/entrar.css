@@ -1,0 +1,84 @@
+@font-face { font-family: "Work Sans"; font-weight: 300; font-display: swap; src: url("../fonts/work-sans-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "Work Sans"; font-weight: 400; font-display: swap; src: url("../fonts/work-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Work Sans"; font-weight: 500; font-display: swap; src: url("../fonts/work-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Work Sans"; font-weight: 600; font-display: swap; src: url("../fonts/work-sans-latin-600-normal.woff2") format("woff2"); }
+/* Login/Cadastro do TCC (LC.css original), com as mesmas animações e ajustes para celular. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Work Sans", Arial, sans-serif; background: #111 url(../img/textura.jpg); color: #070707; padding-bottom: 44px; }
+.lc { display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 90px 16px 40px; }
+.lc-caixa { position: relative; width: 960px; max-width: 100%; height: 560px; }
+.content { background: #fff; border-radius: 15px; width: 100%; height: 100%; justify-content: space-between; align-items: center; position: relative; }
+.content::before { content: ""; position: absolute; background: #2c2c2c; width: 40%; height: 100%; border-radius: 15px 0 0 15px; left: 0; }
+.title { font-size: 28px; font-weight: 600; outline: none; }
+.title-primary { color: #fff; }
+.title-second { color: #070707; }
+.description { font-size: 18px; font-weight: 300; line-height: 30px; }
+.description-primary { color: #fff; }
+.description-second { color: #070707; padding: 14px 20px; text-align: center; }
+.btn { border-radius: 15px; text-transform: uppercase; color: #fff; font-size: 11px; padding: 11px 30px; cursor: pointer; font-weight: 600; letter-spacing: 1px; width: 160px; align-self: center; border: none; margin-top: 1rem; font-family: inherit; }
+.btn-primary { background: transparent; border: 1px solid #fff; transition: background-color .5s; }
+.btn-primary:hover { background: #fff; color: #070707; }
+.btn-second { background: #070707; border: 1px solid #fff; transition: background-color .5s; }
+.btn-second:hover:not(:disabled) { background: #f6db12; color: #070707; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.first-content { display: flex; }
+.first-content .second-column { z-index: 11; }
+.first-column { text-align: center; width: 40%; z-index: 10; padding: 0 20px; }
+.second-column { width: 60%; display: flex; flex-direction: column; align-items: center; padding: 0 20px; }
+.social-media { margin: 1rem 0 .4rem; }
+.list-social-media { display: flex; list-style: none; gap: 10px; }
+.item-social-media { border: 1px solid #f6db12; border-radius: 50%; width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; color: #070707; font-size: 16px; }
+.form { display: flex; flex-direction: column; width: 70%; }
+.form fieldset { border: 0; display: flex; flex-direction: column; }
+.form fieldset:disabled .label-input { opacity: .7; }
+.label-input { background: #ecf0f1; display: flex; align-items: center; margin: 7px 8px; }
+.label-input input { height: 52px; width: 100%; border: none; background: #fff; padding: 0 10px; font: inherit; }
+.icon-modify { color: #7f8c8d; padding: 0 12px; }
+.aviso-login { font-size: 13px; color: #555; text-align: center; margin: 10px 8px 0; }
+.second-content { position: absolute; inset: 0; display: flex; }
+.second-content .first-column { order: 2; z-index: -1; }
+.second-content .second-column { order: 1; z-index: -1; }
+
+.sign-in-js .first-content .first-column { z-index: -1; }
+.sign-in-js .second-content .second-column { z-index: 11; }
+.sign-in-js .second-content .first-column { z-index: 13; }
+.sign-in-js .content::before { left: 60%; border-radius: 0 15px 15px 0; animation: slidein .9s; z-index: 12; }
+.sign-up-js .content::before { animation: slideout .9s; z-index: 12; }
+.sign-up-js .second-content .first-column, .sign-up-js .second-content .second-column { z-index: -1; }
+.sign-up-js .first-content .second-column { z-index: 11; }
+.sign-up-js .first-content .first-column { z-index: 13; }
+.sign-in-js .first-content .second-column { z-index: -1; position: relative; animation: deslocamentoEsq .4s; }
+.sign-up-js .second-content .second-column { position: relative; z-index: -1; animation: deslocamentoDir .4s; }
+@keyframes deslocamentoEsq { from { left: 0; opacity: 1; z-index: 12; } to { left: -110px; opacity: 0; z-index: -1; } }
+@keyframes deslocamentoDir { from { left: 0; z-index: 12; } to { left: 110px; z-index: -1; } }
+@keyframes slidein { from { left: 0; width: 40%; } to { left: 60%; width: 40%; } }
+@keyframes slideout { from { left: 60%; width: 40%; } to { left: 0; width: 40%; } }
+
+#botao-voltar { position: fixed; z-index: 20; padding: 12px 32px; border-radius: 50px; background: #fff; box-shadow: 0 0 8px rgba(0,0,0,.05); letter-spacing: 1.5px; text-transform: uppercase; font-size: 16px; transition: all .5s ease; text-decoration: none; top: 20px; left: 20px; color: #070707; }
+#botao-voltar:hover { letter-spacing: 3px; background: #f6db12; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #f6db12; outline-offset: 3px; }
+
+.faixa-demo { position: fixed; left: 0; right: 0; bottom: 0; z-index: 2500; background: #070707; color: #fff; font-size: 13px; line-height: 1.4; padding: 8px 16px; text-align: center; border-top: 3px solid #f6db12; }
+.faixa-demo strong { color: #f6db12; }
+.faixa-demo a { color: #f6db12; margin-left: 6px; }
+
+/* Celular: o painel escuro vira uma faixa em cima, sem esconder o formulário */
+@media (max-width: 760px) {
+  .lc-caixa { height: auto; }
+  .content, .second-content { position: relative; flex-direction: column; height: auto; }
+  .content::before { display: none; }
+  .first-column, .second-column { width: 100%; }
+  .first-column { background: #2c2c2c; border-radius: 15px 15px 0 0; padding: 26px 16px 22px; }
+  .second-column { padding: 10px 12px 26px; }
+  .form { width: 100%; }
+  .second-content { display: none; }
+  .sign-in-js .first-content { display: none; }
+  .sign-in-js .second-content { display: flex; }
+  .second-content .first-column { order: 0; }
+  .sign-in-js .content::before, .sign-up-js .content::before { animation: none; }
+  .sign-in-js .first-content .second-column, .sign-up-js .second-content .second-column { animation: none; left: 0; }
+  .first-column, .second-column, .second-content .first-column, .second-content .second-column { z-index: 1 !important; }
+  .title { font-size: 24px; }
+}
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+@media (max-width: 600px) { .faixa-demo .longo { display: none; } }

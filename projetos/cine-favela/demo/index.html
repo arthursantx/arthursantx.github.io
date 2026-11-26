@@ -3,179 +3,332 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; style-src 'self' 'unsafe-inline' https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; font-src 'self' data: https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; img-src 'self' data: blob: https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; media-src 'self' blob: https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; connect-src 'self' https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; frame-src https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; worker-src 'self' blob: https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="noindex">
-  <title>Cine Favela · Demonstração de portfólio (TCC ETEC)</title>
-  <meta name="description" content="Redesenho do site criado como TCC na ETEC Heliópolis para a ONG Cine Favela. Demonstração de portfólio, sem coleta de dados.">
-  <meta name="theme-color" content="#0b0b0b">
-  <link rel="stylesheet" href="demo.css">
-  <script src="demo.js" defer></script>
+  <title>Início · Cine Favela (demonstração do TCC)</title>
+  <meta name="description" content="Cine Favela: cine-teatro gratuito em Heliópolis. Redesenho do TCC da equipe AVERY (ETEC Heliópolis).">
+  <meta name="theme-color" content="#070707">
+  <link rel="icon" href="img/logo-88.webp" type="image/webp">
+  <link rel="preload" href="fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/icomoon.css">
+  <link rel="stylesheet" href="css/animate.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cf.css">
+  <script src="js/cf.js"></script>
 </head>
 <body>
-  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+	<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+	<div id="page">
+		<nav class="gtco-nav" aria-label="Principal">
+			<div class="gtco-container">
+				<div class="row">
+					<div class="col-xs-2">
+						<div id="gtco-logo"><a href="index.html">CINE FAVELA.</a></div>
+					</div>
+					<div class="col-xs-8 text-center menu-1">
+						<ul>
+							<li class="active"><a href="index.html" aria-current="page">MENU</a></li>
+							<li><a href="sobre.html">SOBRE</a></li>
+							<li><a href="eventos.html">EVENTOS</a></li>
+							<li><a href="projetos.html">PROJETOS</a></li>
+							<li><a href="doacao.html">DOAÇÃO</a></li>
+							<li><a href="voluntariado.html">VOLUNTARIADO</a></li>
+						</ul>
+					</div>
+					<div class="col-xs-2 text-right hidden-xs menu-2">
+						<ul>
+							<li class="btn-cta"><a href="entrar.html"><span>Login/Cadastro</span></a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</nav>
+		<header id="gtco-header" class="gtco-cover bg-palco">
+			<div class="gtco-container">
+				<div class="row">
+					<div class="col-md-8 col-md-offset-2 text-center">
+						<div class="display-t">
+							<div class="display-tc animate-box" data-animate-effect="fadeIn">
+								<h1>CINE FAVELA</h1>
+								<h2>"Arte além dos muros".</h2>
+								<p><a href="eventos.html" class="btn btn-default">Reservar uma sessão</a> <a href="entrar.html" class="btn btn-default">Login/Cadastro</a></p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+		<main id="conteudo" tabindex="-1">
+		<div id="gtco-features">
+			<div class="gtco-container">
+				<div class="row">
+					<div class="col-md-4 col-sm-4">
+						<div class="feature-center animate-box" data-animate-effect="fadeIn">
+							<span class="icon"><i class="icon-eye" aria-hidden="true"></i></span>
+							<h3>Faça sua Reserva</h3>
+							<p>Escolha a sessão, reserve sua cadeira e garanta seu lugar.</p>
+							<p><a href="eventos.html" class="btn btn-primary">Ver sessões</a></p>
+						</div>
+					</div>
+					<div class="col-md-4 col-sm-4">
+						<div class="feature-center animate-box" data-animate-effect="fadeIn">
+							<span class="icon"><i class="icon-command" aria-hidden="true"></i></span>
+							<h3>Doações</h3>
+							<p>Ajude-nos a ajudar a nossa comunidade, para que possamos apoiar quem mais precisa.</p>
+							<p><a href="doacao.html" class="btn btn-primary">Como doar</a></p>
+						</div>
+					</div>
+					<div class="col-md-4 col-sm-4">
+						<div class="feature-center animate-box" data-animate-effect="fadeIn">
+							<span class="icon"><i class="icon-power" aria-hidden="true"></i></span>
+							<h3>Projetos</h3>
+							<p>Diversos projetos feitos para melhorar a comunidade e o ensino.</p>
+							<p><a href="projetos.html" class="btn btn-primary">Conhecer projetos</a></p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
 
-  <div class="aviso" role="note">
-    <p><strong>Demonstração de portfólio.</strong> Este não é o site oficial do Cine Favela. É a versão redesenhada do TCC que fizemos na ETEC Heliópolis, e nenhum dado digitado aqui é enviado ou guardado.
-      <a href="../">Ver o estudo de caso</a></p>
-  </div>
+		<div id="gtco-features-2">
+			<div class="gtco-container">
+				<div class="row">
+					<div class="col-md-8 col-md-offset-2 text-center gtco-heading">
+						<h2>Propósitos</h2>
+						<p>O CINE FAVELA existe há quase 20 anos, sempre buscando dar oportunidade às pessoas da periferia.</p>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-md-6">
+						<div class="feature-left animate-box" data-animate-effect="fadeInLeft">
+							<span class="icon"><i class="icon-check" aria-hidden="true"></i></span>
+							<div class="feature-copy">
+								<h3>Cursos de Aprendizagem</h3>
+								<p>Uma das principais características do CINE FAVELA é oferecer cursos totalmente gratuitos.</p>
+							</div>
+						</div>
+						<div class="feature-left animate-box" data-animate-effect="fadeInLeft">
+							<span class="icon"><i class="icon-check" aria-hidden="true"></i></span>
+							<div class="feature-copy">
+								<h3>Sessões</h3>
+								<p>As sessões de filmes são totalmente gratuitas ao público, com direito a pipoca e refrigerante.</p>
+							</div>
+						</div>
+						<div class="feature-left animate-box" data-animate-effect="fadeInLeft">
+							<span class="icon"><i class="icon-check" aria-hidden="true"></i></span>
+							<div class="feature-copy">
+								<h3>Produção Audiovisual</h3>
+								<p>Além de ser um cinema, o CINE FAVELA dá a oportunidade a quem quer produzir os próprios filmes.</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-6">
+						<div class="gtco-video gtco-bg bg-geometrico animate-box" data-animate-effect="fadeInRight">
+							<a href="https://youtu.be/YlP77mn0ffQ" rel="noopener" target="_blank"><i class="icon-video2" aria-hidden="true"></i><span class="sr-only">Assistir ao vídeo do Cine Favela no YouTube (abre em nova aba)</span></a>
+							<div class="overlay"></div>
+							<span class="video-legenda">Assista no YouTube</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
 
-  <header class="topo">
-    <div class="topo-dentro">
-      <a class="marca" href="#inicio" aria-label="Cine Favela, início">
-        <span class="marca-selo"><img src="logo.webp" alt="" width="44" height="42"></span>
-        <span>Cine Favela</span>
-      </a>
-      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" data-menu-botao>
-        <span class="menu-icone" aria-hidden="true"></span><span class="visualmente-oculto">Abrir menu</span>
-      </button>
-      <nav id="menu" class="menu" aria-label="Principal" data-menu>
-        <a href="#sobre">Sobre</a>
-        <a href="#sessoes">Sessões</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#ajudar">Como ajudar</a>
-        <button class="tema" type="button" data-tema aria-pressed="false">
-          <span class="tema-rotulo">Modo claro</span>
-        </button>
-      </nav>
-    </div>
-  </header>
+		<section class="gtco-bg gtco-counter bg-faixa" aria-label="O Cine Favela em números">
+			<div class="gtco-container">
+				<div class="row">
+					<div class="display-t">
+						<div class="display-tc">
+							<div class="col-md-3 col-sm-6 animate-box">
+								<div class="feature-center">
+									<span class="icon"><i class="icon-eye" aria-hidden="true"></i></span>
+									<span class="counter js-counter" data-to="2" data-speed="2500">2</span>
+									<span class="counter-label">Sessões por semana</span>
+								</div>
+							</div>
+							<div class="col-md-3 col-sm-6 animate-box">
+								<div class="feature-center">
+									<span class="icon"><i class="icon-anchor" aria-hidden="true"></i></span>
+									<span class="counter js-counter" data-to="5782" data-speed="3000">5.782</span>
+									<span class="counter-label">Público</span>
+								</div>
+							</div>
+							<div class="col-md-3 col-sm-6 animate-box">
+								<div class="feature-center">
+									<span class="icon"><i class="icon-briefcase" aria-hidden="true"></i></span>
+									<span class="counter js-counter" data-to="12" data-speed="2500">12</span>
+									<span class="counter-label">Festivais concluídos</span>
+								</div>
+							</div>
+							<div class="col-md-3 col-sm-6 animate-box">
+								<div class="feature-center">
+									<span class="icon"><i class="icon-clock" aria-hidden="true"></i></span>
+									<span class="counter js-counter" data-to="19" data-speed="2500">19</span>
+									<span class="counter-label">Anos de trabalho</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
 
-  <main id="conteudo">
-    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
-      <div class="hero-luz" aria-hidden="true"></div>
-      <div class="hero-palco" aria-hidden="true"></div>
-      <div class="hero-dentro">
-        <p class="sobretitulo">Heliópolis · São Paulo · desde 2003</p>
-        <h1 id="hero-titulo">Arte além dos muros.</h1>
-        <p class="hero-texto">O primeiro cine-teatro dentro de Heliópolis. Sessões gratuitas de cinema, cursos e produção audiovisual feitos pela comunidade, para a comunidade.</p>
-        <p class="acoes">
-          <a class="botao botao-cheio" href="#sessoes">Reservar uma sessão</a>
-          <a class="botao botao-contorno" href="#ajudar">Quero ajudar</a>
-        </p>
-      </div>
-    </section>
+		<section id="gtco-testimonial" aria-labelledby="depo-titulo">
+			<div class="gtco-container">
+				<div class="row animate-box">
+					<div class="col-md-8 col-md-offset-2 text-center gtco-heading">
+						<h2 id="depo-titulo">Declarações</h2>
+					</div>
+				</div>
+				<div class="row animate-box">
+					<div class="owl-carousel owl-carousel-fullwidth" aria-roledescription="carrossel" aria-label="Depoimentos de moradores">
+						<div class="item">
+							<div class="testimony-slide active text-center">
+								<figure><b class="iniciais" aria-hidden="true">KT</b></figure>
+								<span>Kassia Oliveira Ledo de Túlio, <a href="https://www.instagram.com/cinefavelaheliopolis/" rel="noopener" target="_blank">Instagram</a></span>
+								<blockquote>
+									<p>&ldquo;Lugar que proporciona inclusão cultural dos moradores de Heliópolis. Sempre com cursos muito legais como libras, informática, capoeira, entre outros.&rdquo;</p>
+								</blockquote>
+							</div>
+						</div>
+						<div class="item">
+							<div class="testimony-slide active text-center">
+								<figure><b class="iniciais" aria-hidden="true">WR</b></figure>
+								<span>Wellington Ribeiro, <a href="https://www.instagram.com/cinefavelaheliopolis/" rel="noopener" target="_blank">Instagram</a></span>
+								<blockquote>
+									<p>&ldquo;Ótimo projeto social em Heliópolis, com pessoas sérias que estimulam o desenvolvimento da arte.&rdquo;</p>
+								</blockquote>
+							</div>
+						</div>
+						<div class="item">
+							<div class="testimony-slide active text-center">
+								<figure><b class="iniciais" aria-hidden="true">FF</b></figure>
+								<span>Fábio Fonseca, <a href="https://www.instagram.com/cinefavelaheliopolis/" rel="noopener" target="_blank">Instagram</a></span>
+								<blockquote>
+									<p>&ldquo;Lugar onde várias ações sociais acontecem, muito importante pra comunidade de Heliópolis.&rdquo;</p>
+								</blockquote>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
 
-    <section class="faixa" aria-label="O Cine Favela em números">
-      <ul class="numeros">
-        <li><strong>2003</strong><span>início do grupo de moradores</span></li>
-        <li><strong>+5.000</strong><span>pessoas de público estimado</span></li>
-        <li><strong>0</strong><span>reais para assistir: as sessões são gratuitas</span></li>
-        <li><strong>50</strong><span>vagas no projeto Melhor Idade</span></li>
-      </ul>
-    </section>
-
-    <section class="secao" id="sobre" aria-labelledby="sobre-titulo">
-      <div class="dentro duas-colunas">
-        <div>
-          <p class="sobretitulo">Nossa história</p>
-          <h2 id="sobre-titulo">Cinema como instrumento de integração cultural e social</h2>
-        </div>
-        <div class="texto">
-          <p>Em 2003, um grupo de moradores de Heliópolis se reuniu para promover a inclusão cultural de jovens da periferia de São Paulo por meio das artes cênicas e cinematográficas.</p>
-          <p>Em 2004, o grupo fundou a associação que hoje se chama <strong>Associação Cultural Artística Cine Favela</strong> e abriu a primeira sede de cine-teatro dentro da comunidade, uma das maiores do Brasil.</p>
-          <p>Desde então, as ações levam cinema de qualidade e formação de público a mais de 5.000 pessoas, a partir de Heliópolis e chegando a outras comunidades, como a Cidade Tiradentes.</p>
-        </div>
-      </div>
-      <div class="dentro cartoes">
-        <article class="cartao">
-          <span class="cartao-icone" aria-hidden="true">▶</span>
-          <h3>Sessões gratuitas</h3>
-          <p>Filmes para toda a família, com pipoca e refrigerante, sem cobrar ingresso.</p>
-        </article>
-        <article class="cartao">
-          <span class="cartao-icone" aria-hidden="true">✎</span>
-          <h3>Cursos de aprendizagem</h3>
-          <p>Cursos gratuitos como libras, informática e capoeira, abertos aos moradores.</p>
-        </article>
-        <article class="cartao">
-          <span class="cartao-icone" aria-hidden="true">◉</span>
-          <h3>Produção audiovisual</h3>
-          <p>Apoio para quem quer produzir os próprios filmes e contar histórias da periferia.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="secao secao-escura" id="sessoes" aria-labelledby="sessoes-titulo">
-      <div class="dentro">
-        <p class="sobretitulo">Programação</p>
-        <h2 id="sessoes-titulo">Luz, câmera e ação</h2>
-        <p class="intro">Escolha uma sessão e reserve sua cadeira antes de sair de casa. Esta era a principal funcionalidade pedida pela ONG: organizar o público de cada sessão.</p>
-        <p class="nota">Programação de exemplo, com as sessões que estavam no site do TCC em novembro de 2023.</p>
-        <ul class="sessoes" data-sessoes>
-          <li><button type="button" class="sessao" data-sessao="Cine-Quarta · 15/11 · 19h30 · Frankenstein"><span class="sessao-data"><b>15</b>nov</span><span class="sessao-info"><span class="sessao-tipo">Cine-Quarta · 19h30</span><span class="sessao-filme">Frankenstein</span></span><span class="sessao-acao">Reservar</span></button></li>
-          <li><button type="button" class="sessao" data-sessao="Sexta de Cinema · 17/11 · 20h · Pelé: a História"><span class="sessao-data"><b>17</b>nov</span><span class="sessao-info"><span class="sessao-tipo">Sexta de Cinema · 20h</span><span class="sessao-filme">Pelé: a História</span></span><span class="sessao-acao">Reservar</span></button></li>
-          <li><button type="button" class="sessao" data-sessao="Cine-Quarta · 22/11 · 19h30 · Barbie"><span class="sessao-data"><b>22</b>nov</span><span class="sessao-info"><span class="sessao-tipo">Cine-Quarta · 19h30</span><span class="sessao-filme">Barbie</span></span><span class="sessao-acao">Reservar</span></button></li>
-          <li><button type="button" class="sessao" data-sessao="Sexta de Cinema · 24/11 · 20h · Formiguinhas"><span class="sessao-data"><b>24</b>nov</span><span class="sessao-info"><span class="sessao-tipo">Sexta de Cinema · 20h</span><span class="sessao-filme">Formiguinhas</span></span><span class="sessao-acao">Reservar</span></button></li>
-          <li><button type="button" class="sessao" data-sessao="Sexta de Cinema · 01/12 · 22h · À Espera de um Milagre"><span class="sessao-data"><b>01</b>dez</span><span class="sessao-info"><span class="sessao-tipo">Sexta de Cinema · 22h</span><span class="sessao-filme">À Espera de um Milagre</span></span><span class="sessao-acao">Reservar</span></button></li>
-        </ul>
-
-        <div class="reserva" data-reserva hidden>
-          <div class="reserva-topo">
-            <div>
-              <p class="sobretitulo">Reserva de cadeira</p>
-              <h3 data-reserva-titulo tabindex="-1">Sessão</h3>
-            </div>
-            <button type="button" class="botao botao-contorno botao-pequeno" data-reserva-fechar>Fechar</button>
-          </div>
-          <p class="tela" aria-hidden="true">TELA</p>
-          <div class="assentos" role="group" aria-label="Mapa de cadeiras. Cadeiras marcadas como ocupadas não podem ser escolhidas." data-assentos></div>
-          <ul class="legenda" aria-hidden="true">
-            <li><i class="livre"></i>Livre</li><li><i class="ocupado"></i>Ocupada</li><li><i class="escolhido"></i>Sua escolha</li>
-          </ul>
-          <p class="reserva-status" role="status" aria-live="polite" data-reserva-status>Escolha até 4 cadeiras.</p>
-          <button type="button" class="botao botao-cheio" data-reserva-confirmar disabled>Confirmar reserva</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="secao" id="projetos" aria-labelledby="projetos-titulo">
-      <div class="dentro duas-colunas">
-        <div>
-          <p class="sobretitulo">Projetos</p>
-          <h2 id="projetos-titulo">Projeto Melhor Idade</h2>
-        </div>
-        <div class="texto">
-          <p>Inclusão digital para 50 pessoas da melhor idade de Heliópolis, com atividades de artes, informática e audiovisual.</p>
-          <p>O site reúne os projetos da ONG em um só lugar, para que moradores, voluntários e apoiadores entendam o impacto de cada iniciativa.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="secao secao-amarela" id="ajudar" aria-labelledby="ajudar-titulo">
-      <div class="dentro">
-        <p class="sobretitulo">Como ajudar</p>
-        <h2 id="ajudar-titulo">Faça parte dessa história</h2>
-        <div class="ajuda">
-          <article class="ajuda-cartao">
-            <h3>Doe</h3>
-            <p>No TCC, a doação online foi pensada para reduzir para menos de cinco minutos o tempo de contribuir e para dar à ONG controle sobre o que entra.</p>
-            <p class="nota-forte">Nesta demonstração a doação está desativada. Para doar de verdade, procure os canais oficiais do Cine Favela.</p>
-          </article>
-          <article class="ajuda-cartao">
-            <h3>Seja voluntário</h3>
-            <form class="form" data-form novalidate>
-              <p class="nota-forte">Formulário de demonstração: nada é enviado nem guardado.</p>
-              <label>Nome<input type="text" name="nome" autocomplete="off" required></label>
-              <fieldset>
-                <legend>Como quer ajudar?</legend>
-                <label class="opcao"><input type="radio" name="tipo" value="divulgacao" checked> Divulgação</label>
-                <label class="opcao"><input type="radio" name="tipo" value="organizacao"> Organização das sessões</label>
-              </fieldset>
-              <button type="submit" class="botao botao-escuro">Simular inscrição</button>
-              <p class="form-status" role="status" aria-live="polite" data-form-status></p>
-            </form>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="rodape">
-    <div class="dentro rodape-dentro">
-      <p><strong>Cine Favela</strong> · “Arte além dos muros.” · Heliópolis, São Paulo</p>
-      <p>Site criado em 2023 como TCC do Técnico em Desenvolvimento de Sistemas da ETEC Heliópolis pela equipe AVERY. Redesenho de 2026 para o portfólio de <a href="https://arthursantx.github.io/">Arthur Borges</a>.</p>
-    </div>
-  </footer>
+		<section id="gtco-services" aria-labelledby="novidades-titulo">
+			<div class="gtco-container">
+				<div class="row animate-box">
+					<div class="col-md-8 col-md-offset-2 text-center pgtco-heading">
+						<h2 id="novidades-titulo">Novidades</h2>
+						<p>Renovamos o site do Cine Favela para deixá-lo mais funcional.</p>
+					</div>
+				</div>
+				<div class="row animate-box">
+					<div class="gtco-tabs">
+						<ul class="gtco-tab-nav">
+							<li class="active"><a href="#painel-1" data-tab="1"><span class="icon visible-xs" aria-hidden="true"><i class="icon-briefcase"></i></span><span class="hidden-xs">Design</span><span class="sr-only visible-xs-inline">Design</span></a></li>
+							<li><a href="#painel-2" data-tab="2"><span class="icon visible-xs" aria-hidden="true"><i class="icon-check"></i></span><span class="hidden-xs">Inovação</span><span class="sr-only visible-xs-inline">Inovação</span></a></li>
+							<li><a href="#painel-3" data-tab="3"><span class="icon visible-xs" aria-hidden="true"><i class="icon-bar-graph"></i></span><span class="hidden-xs">Funcionalidades</span><span class="sr-only visible-xs-inline">Funcionalidades</span></a></li>
+							<li><a href="#painel-4" data-tab="4"><span class="icon visible-xs" aria-hidden="true"><i class="icon-command"></i></span><span class="hidden-xs">Logo</span><span class="sr-only visible-xs-inline">Logo</span></a></li>
+						</ul>
+						<div class="gtco-tab-content-wrap">
+							<div class="gtco-tab-content tab-content active" id="painel-1" data-tab-content="1">
+								<div class="col-md-6">
+									<div class="icon icon-xlg"><img src="img/faixa.webp" alt="" width="550" height="550" loading="lazy"></div>
+								</div>
+								<div class="col-md-6">
+									<h3 class="h1">Design</h3>
+									<p>O Cine Favela renovou o seu design, tornando-o melhor e mais sofisticado.</p><p>Um design simples, porém aprimorado, com novas características e novas funções.</p>
+									<div class="row">
+										<div class="col-md-6"><h4 class="h2 uppercase">Melhorias</h4><p>Agora, o site apresenta diversas melhorias para você.</p></div><div class="col-md-6"><h4 class="h2 uppercase">Funcionalidade</h4><p>Um site muito mais funcional e com acesso ao público.</p></div>
+									</div>
+								</div>
+							</div>
+							<div class="gtco-tab-content tab-content" id="painel-2" data-tab-content="2">
+								<div class="col-md-6">
+									<div class="icon icon-xlg"><img src="img/losangos.webp" alt="" width="550" height="550" loading="lazy"></div>
+								</div>
+								<div class="col-md-6">
+									<h3 class="h1">Inovação</h3>
+									<p>Com o site, ficou muito mais fácil o acesso direto ao Cine Favela para quem quer saber quem somos.</p><p>E para quem já conhece, ficou mais fácil reservar as cadeiras antes das sessões.</p>
+									<div class="row">
+										<div class="col-md-6"><h4 class="h2 uppercase">Usabilidade</h4><p>Quem quer garantir a sua cadeira consegue fazer isso em minutos.</p></div><div class="col-md-6"><h4 class="h2 uppercase">Controle</h4><p>Com as reservas, a ONG sabe quantas pessoas vêm e organiza melhor cada sessão.</p></div>
+									</div>
+								</div>
+							</div>
+							<div class="gtco-tab-content tab-content" id="painel-3" data-tab-content="3">
+								<div class="col-md-6">
+									<div class="icon icon-xlg"><img src="img/geometrico.webp" alt="" width="550" height="550" loading="lazy"></div>
+								</div>
+								<div class="col-md-6">
+									<h3 class="h1">Funcionalidades</h3>
+									<p>Agora você pode reservar cadeiras da sua casa e garantir seu lugar na sessão.</p><p>As doações podem ser feitas pela internet, facilitando a sua doação e o nosso trabalho.</p>
+									<div class="row">
+										<div class="col-md-6"><h4 class="h2 uppercase">Facilidade</h4><p>Fica muito mais fácil manter o controle das sessões e das doações.</p></div><div class="col-md-6"><h4 class="h2 uppercase">Velocidade</h4><p>Doar leva menos de 5 minutos.</p></div>
+									</div>
+								</div>
+							</div>
+							<div class="gtco-tab-content tab-content" id="painel-4" data-tab-content="4">
+								<div class="col-md-6">
+									<div class="icon icon-xlg"><img src="img/logo.webp" alt="" width="550" height="550" loading="lazy"></div>
+								</div>
+								<div class="col-md-6">
+									<h3 class="h1">Logo</h3>
+									<p>Apesar das mudanças, o Cine Favela continua com a mesma cara de sempre.</p>
+									<div class="row">
+										<div class="col-md-6"><h4 class="h2 uppercase">Cores</h4><p>Preto, branco e amarelo: as cores do Cine Favela, sofisticadas e atraentes aos olhos.</p></div><div class="col-md-6"><h4 class="h2 uppercase">Símbolo</h4><p>O símbolo retrata a paisagem da favela e mostra que há muita beleza dentro da periferia.</p></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<div class="gtco-bg gtco-counter bg-faixa">
+			<div class="gtco-container">
+				<div class="row">
+					<div class="display-t">
+						<div class="display-tc">
+							<div class="col-md-12 animate-box text-center">
+								<p class="h1">"Arte além dos muros".</p>
+								<p class="h2">Como você nunca viu.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		</main>
+	<footer id="gtco-footer">
+		<div class="gtco-container">
+			<div class="row row-pb-md">
+				<div class="col-md-12 text-center">
+					<h3>CINE FAVELA &amp; AVERY</h3>
+					<p>"Inovando com Coração, Transformando o Mundo com Tecnologia".</p>
+					<div class="row copyright">
+						<div class="col-md-12">
+							<p class="text-center">
+								<small class="block">&copy; 2023 CINE FAVELA. Todos os direitos reservados.</small>
+								<small class="block">Projeto de TCC feito pela AVERY · ETEC Heliópolis</small>
+							</p>
+							<ul class="gtco-social-icons text-center" aria-label="Redes oficiais do Cine Favela">
+								<li><a href="https://www.facebook.com/cinefavela.heliopolis/" rel="noopener" target="_blank"><i class="icon-facebook" aria-hidden="true"></i><span class="sr-only">Facebook (abre em nova aba)</span></a></li>
+								<li><a href="https://www.linkedin.com/company/cinefavelaheliopolis/" rel="noopener" target="_blank"><i class="icon-linkedin" aria-hidden="true"></i><span class="sr-only">LinkedIn (abre em nova aba)</span></a></li>
+								<li><a href="https://www.instagram.com/cinefavelaheliopolis/" rel="noopener" target="_blank"><i class="icon-instagram" aria-hidden="true"></i><span class="sr-only">Instagram (abre em nova aba)</span></a></li>
+								<li><a href="https://www.youtube.com/@CineFavela" rel="noopener" target="_blank"><i class="icon-youtube" aria-hidden="true"></i><span class="sr-only">YouTube (abre em nova aba)</span></a></li>
+							</ul>
+							<p class="creditos-2026">Redesenho de 2026 para o portfólio de <a href="https://arthursantx.github.io/">Arthur Borges</a>, integrante da equipe.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+	</div>
+	<div class="gototop js-top">
+		<a href="#" class="js-gotop"><i class="icon-arrow-up" aria-hidden="true"></i><span class="sr-only">Voltar ao topo</span></a>
+	</div>
+	<div class="faixa-demo" role="note"><strong>Demonstração de portfólio.</strong> Não é o site oficial do Cine Favela: <span class="longo">é o TCC da equipe AVERY (ETEC Heliópolis, 2023), redesenhado em 2026. </span>Nada digitado aqui é enviado.<a href="https://arthursantx.github.io/projetos/cine-favela/">Ver estudo de caso</a></div>
 </body>
 </html>

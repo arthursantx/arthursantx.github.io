@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; style-src 'self' 'unsafe-inline' https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; font-src 'self' data: https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; img-src 'self' data: blob: https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; media-src 'self' blob: https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; connect-src 'self' https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; frame-src https://vlibras.gov.br https://*.vlibras.gov.br https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; worker-src 'self' blob: https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex">
+  <title>Login/Cadastro · Cine Favela (demonstração do TCC)</title>
+  <meta name="description" content="Tela de login e cadastro do TCC do Cine Favela (desativada na demonstração).">
+  <meta name="theme-color" content="#070707">
+  <link rel="icon" href="img/logo-88.webp" type="image/webp">
+  <link rel="preload" href="fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/icomoon.css">
+  <link rel="stylesheet" href="css/entrar.css">
+  <script src="js/cf.js"></script>
+</head>
+<body>
+	<a href="index.html" id="botao-voltar">Voltar</a>
+	<main class="lc">
+		<div class="lc-caixa">
+			<div class="content first-content">
+				<div class="first-column">
+					<h2 class="title title-primary">Bem-vindo de volta!</h2>
+					<p class="description description-primary">Já tem conta? Entre com seus dados.</p>
+					<button id="signin" class="btn btn-primary" type="button">Logar</button>
+				</div>
+				<div class="second-column">
+					<h1 class="title title-second" tabindex="-1">Criar Conta</h1>
+					<div class="social-media">
+				<ul class="list-social-media" aria-hidden="true">
+					<li class="item-social-media"><i class="icon-facebook"></i></li>
+					<li class="item-social-media"><i class="icon-linkedin"></i></li>
+					<li class="item-social-media"><i class="icon-google"></i></li>
+				</ul>
+					</div>
+					<p class="description description-second">Use seu e-mail para o cadastro:</p>
+					<form class="form" action="#" novalidate>
+						<fieldset disabled>
+						<label class="label-input" for="c-nome"><i class="icon-user icon-modify" aria-hidden="true"></i><span class="sr-only">Nome</span><input type="text" id="c-nome" placeholder="Nome" autocomplete="off"></label>
+						<label class="label-input" for="c-email"><i class="icon-mail icon-modify" aria-hidden="true"></i><span class="sr-only">E-mail</span><input type="email" id="c-email" placeholder="E-mail" autocomplete="off"></label>
+						<label class="label-input" for="c-senha"><i class="icon-lock icon-modify" aria-hidden="true"></i><span class="sr-only">Senha</span><input type="password" id="c-senha" placeholder="Senha" autocomplete="off"></label>
+						<button class="btn btn-second" type="submit">Cadastrar</button>
+						</fieldset>
+						<p class="aviso-login">Cadastro desativado na demonstração: nada é enviado.</p>
+					</form>
+				</div>
+			</div>
+			<div class="content second-content">
+				<div class="first-column">
+					<h2 class="title title-primary">Olá, Cinéfilo!</h2>
+					<p class="description description-primary">Ainda não tem conta? Cadastre-se e comece essa jornada com a gente.</p>
+					<button id="signup" class="btn btn-primary" type="button">Cadastrar</button>
+				</div>
+				<div class="second-column">
+					<h2 class="title title-second" tabindex="-1">Entrar</h2>
+					<div class="social-media">
+				<ul class="list-social-media" aria-hidden="true">
+					<li class="item-social-media"><i class="icon-facebook"></i></li>
+					<li class="item-social-media"><i class="icon-linkedin"></i></li>
+					<li class="item-social-media"><i class="icon-google"></i></li>
+				</ul>
+					</div>
+					<p class="description description-second">Ou use sua conta de e-mail:</p>
+					<form class="form" action="#" novalidate>
+						<fieldset disabled>
+						<label class="label-input" for="l-email"><i class="icon-mail icon-modify" aria-hidden="true"></i><span class="sr-only">E-mail</span><input type="email" id="l-email" placeholder="E-mail" autocomplete="off"></label>
+						<label class="label-input" for="l-senha"><i class="icon-lock icon-modify" aria-hidden="true"></i><span class="sr-only">Senha</span><input type="password" id="l-senha" placeholder="Senha" autocomplete="off"></label>
+						<button class="btn btn-second" type="submit">Entrar</button>
+						</fieldset>
+						<p class="aviso-login">Login desativado na demonstração: nada é enviado.</p>
+					</form>
+				</div>
+			</div>
+		</div>
+	</main>
+	<div class="faixa-demo" role="note"><strong>Demonstração de portfólio.</strong> Não é o site oficial do Cine Favela: <span class="longo">é o TCC da equipe AVERY (ETEC Heliópolis, 2023), redesenhado em 2026. </span>Nada digitado aqui é enviado.<a href="https://arthursantx.github.io/projetos/cine-favela/">Ver estudo de caso</a></div>
+</body>
+</html>
